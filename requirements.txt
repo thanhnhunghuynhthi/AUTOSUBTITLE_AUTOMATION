@@ -1,0 +1,4 @@
+faster-whisper>=1.2,<2
+watchdog>=6,<7
+imageio-ffmpeg>=0.6,<1
+numpy>=1.26,<3
